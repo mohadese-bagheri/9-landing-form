@@ -1,0 +1,203 @@
+
+@font-face{
+    font-family: 'vazirmatn';
+    src: url(../fonts/Vazir.woff2);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    font-family: vazirmatn;
+    direction: ltr;
+    text-decoration: none;
+}
+
+body{
+    display: flex;
+    position: relative;
+    margin: 0;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 40px;
+}
+
+body::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url(../images/download.jpg) ;
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: -1;
+}
+
+
+.containor{
+    width: 90%;
+    height: 75vh;
+    max-width: 1200px;
+    position: relative;
+    overflow: hidden;
+    background: url(../images/download.jpg);
+    backdrop-filter: blur(3px);
+    box-shadow: 0 10px 30px rgba(0,0, 0, 0.3);
+    background-size: cover;
+    border-radius: 30px;
+    background-position: center;
+    display: flex;
+}
+
+.left_info{
+    width: 50%;
+    padding: 50px;
+    position: relative;
+    z-index: 2;
+}
+
+.welcome{
+    margin-top: 100px;
+    color: white;
+}
+
+.welcome h1{
+    font-size: 46px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.welcome p{
+    font-size: 16px;
+    margin-top: 20px;
+    color: #ddd;
+}
+
+.social{
+    display: flex;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.social i{
+    font-size: 20px;
+    color: #fff;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.social i:hover{
+    transform: translateY(-8px);
+}
+
+.right{
+    width: 50%;
+    padding: 50px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sign_in_heder{
+    direction: ltr;
+    text-align: center;
+    font-size: 28px;
+    color: #fff;
+    font-weight: bold;
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.form{
+    gap: 30px;
+}
+
+.form_group{
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.form_group label{
+    position: absolute;
+    left: 0;
+    top: -15px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.form_group input{
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255, 255, 0.7);
+    font-size: 15px;
+    color: #fff;
+    padding: 10px 10px 40px 10px;
+    outline: none;
+}
+
+.form_group .icon{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #fff;
+}
+
+.remember_pass{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.checkbox_comtainor{
+    display: flex;
+    align-items: center;
+} 
+
+.checkbox_comtainor input{
+    margin-right: 10px;
+}
+
+.forget_password{
+    color: #fff;
+}
+
+.btn_login{
+    width: 100%;
+    padding: 20px;
+    border-radius: 5px;
+    background: linear-gradient(to left, #004d23,  #7de28e);
+    cursor: pointer;
+    margin: 30px 0;
+    color: #fff;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.btn_login:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgba(18, 88, 60, 0.764);
+}
+
+.sign_up{
+    text-align: center;
+    display: flex;
+    color: #fff;
+    font-size: 18px;
+    justify-content: center;
+} 
+
+.sign_up a{
+    color: #004d23;
+    font-weight: bold;
+}
